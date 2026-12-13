@@ -65,50 +65,11 @@ Currently a **Software Engineer at Engineering Brasil**, where I cut a telecom's
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=Experience&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
 
-### 🏢 Engineering Brasil · Software Engineer
-
-<img src="https://img.shields.io/badge/Oct_2026-Present-FFC107?style=for-the-badge&labelColor=0d1117" />
-
-> **Data pipelines for a major Brazilian telecom** · Full-time · São Paulo · Remote · `Python` `BigQuery` `GCP` `Airflow` `PySpark`
-
-- Cut network-incident detection from **up to 7 days → under 24 hours** with a daily pipeline moving **~4M rows/day, 0 malformed**
-- Built a fail-safe validation chain — **146 tests, no real data** — and proved plain Python runs **10x faster** than Vaex
-
-### 🏢 Slyng · Software Engineer
-
-<img src="https://img.shields.io/badge/Sep_2026-Oct_2026-FFC107?style=for-the-badge&labelColor=0d1117" />
-
-> **AI-adoption startup** (Tok & Stok, Mobly, CPFL) · Contract · Remote · `TypeScript` `Next.js` `Supabase` `Clerk` `Vitest`
-
-- Shipped a training-usage report to production in **16 days**, live at the first 2 client companies
-- Made it **fail closed** — counts re-checked in code, **503 tests** — and cut payload by **64%** to lower LLM cost
-
-### 🏢 Mibbers · Full Stack Engineer
-
-<img src="https://img.shields.io/badge/Oct_2025-Sep_2026-FFC107?style=for-the-badge&labelColor=0d1117" />
-
-> **Digital learning platform** with 13,000+ students · Part-time · Remote · `Next.js` `NestJS` `OpenAPI` `pgvector` `DeepSeek`
-
-- Designed the **community product end-to-end**; **97%** of the first 100 users verified the passwordless PIN login
-- Built a **RAG support assistant** for 13,000+ students with pgvector + DeepSeek, chosen through cost/latency/accuracy evals
-
-### 🏢 Refatorando · Product Engineer
-
-<img src="https://img.shields.io/badge/Aug_2025-Sep_2026-FFC107?style=for-the-badge&labelColor=0d1117" />
-
-> **Tech-education company** — 150,000+ users, R$30M revenue (clients include Caixa) · Part-time · Remote · `Next.js` `n8n` `Python`
-
-- Automated a 200-lead sales task with n8n + LLM judge (writes at ≥0.8 confidence); mentored **50+ devs — 10 got job offers**
-- Rebuilt a landing page: mobile blocking time **10,270 ms → 0 ms**, PageSpeed **98 mobile / 100 desktop**
-
-### 🏢 Freelance · Full Stack Engineer
-
-<img src="https://img.shields.io/badge/Oct_2022-Apr_2026-FFC107?style=for-the-badge&labelColor=0d1117" />
-
-> **JOBmodel** — creator & advertiser platform · Remote · `Next.js 14` `TypeScript` `Socket.io`
-
-- Built a 3-role platform frontend (7 route groups, 15 domain services) with all data access behind **29 custom hooks**
-- Replaced Google Maps with IBGE + OpenStreetMap, removing per-request billing
+- **Engineering Brasil** · Software Engineer · *2026–present* — cut network-incident detection from **7 days → under 24h** (4M rows/day)
+- **Slyng** · Software Engineer · *Sep–Oct 2026* — training-usage report shipped to production in **16 days**, 503 tests
+- **Mibbers** · Full Stack Engineer · *2025–2026* — passwordless PIN login at **97%** success; RAG assistant for 13k students
+- **Refatorando** · Product Engineer · *2025–2026* — 150k users · R$30M revenue; mentored **50+ devs (10 hired)**
+- **Freelance · JOBmodel** · Full Stack Engineer · *2022–2026* — 3-role platform frontend, all data behind **29 custom hooks**
 
 <br/>
 
