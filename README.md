@@ -21,16 +21,15 @@
 
 <table>
 <tr>
-<td width="180" align="center" valign="top">
+<td width="150" align="center" valign="top">
 
-<img src="https://github.com/venturelli-91.png" width="130" />
+<img src="https://github.com/venturelli-91.png" width="100" />
 
-<br/><br/>
+<br/>
 
 📍 Brasília, Brazil<br/>
 🕒 GMT-3 · 100% async<br/>
-🗣️ English & Portuguese<br/>
-💼 Open to remote roles
+🗣️ English & Portuguese
 
 </td>
 <td valign="top">
