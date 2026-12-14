@@ -14,9 +14,10 @@
 
 <img src="https://github.com/venturelli-91.png" width="110" alt="Portrait of Aurélio Venturelli" />
 
-**Brasília, Brazil**<br/>
-UTC-3 · Remote<br/>
-English · Portuguese
+**Brazil**<br/>
+UTC-3<br/>
+English<br/>
+Portuguese
 
 </td>
 <td>
