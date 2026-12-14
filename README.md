@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/hero.svg" alt="Aurélio Venturelli, Full Stack Engineer and AI Workflows. React, TypeScript, Node.js, Python" />
+<img width="100%" src="assets/hero.svg" alt="Aurélio Delmondes, Full Stack Engineer and AI Workflows. React, TypeScript, Node.js, Python" />
 
 **Open to remote full stack and product roles · Available across time zones**
 
@@ -12,7 +12,7 @@
 <tr>
 <td width="140" align="center">
 
-<img src="https://github.com/venturelli-91.png" width="110" alt="Portrait of Aurélio Venturelli" />
+<img src="https://github.com/venturelli-91.png" width="110" alt="Portrait of Aurélio Delmondes" />
 
 **Brazil**<br/>
 UTC-3<br/>

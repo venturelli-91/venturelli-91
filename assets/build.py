@@ -93,7 +93,7 @@ def hero():
     w, h, cx, cy = 1200, 560, 600, 178
     name = 'x="600" y="390" font-size="84" font-weight="800" letter-spacing="3"'
     defs = (f'<clipPath id="frame"><path d="{stepped(12, 12, w-24, h-24, 22)}"/></clipPath>'
-            f'<clipPath id="name"><text {name}>Aurélio Venturelli</text></clipPath>')
+            f'<clipPath id="name"><text {name}>Aurélio Delmondes</text></clipPath>')
     dust = "".join(
         f'<circle class="dust" style="animation-delay:-{rnd.uniform(0, 4):.1f}s" cx="{rnd.randint(50, w-50)}" '
         f'cy="{rnd.randint(40, 285)}" r="{rnd.uniform(1, 2.8):.1f}" fill="{PALE}"/>' for _ in range(70))
@@ -110,14 +110,14 @@ def hero():
         + laurel(cx, cy, 116)
         + f'<polygon points="{octagon}" fill="#0D1117" stroke="url(#edge)" stroke-width="5"/>'
         f'<polygon class="glow" points="{inner}" fill="none" stroke="{PALE}" stroke-width="1.5"/>'
-        + text(cx, cy + 25, "AV", 72, weight=800, spacing=-3)
-        + f'<text {name} fill="url(#metal)">Aurélio Venturelli</text>'
+        + text(cx, cy + 25, "AD", 72, weight=800, spacing=-3)
+        + f'<text {name} fill="url(#metal)">Aurélio Delmondes</text>'
         f'<g clip-path="url(#name)"><rect class="sheen" y="300" width="220" height="130" fill="url(#light)"/></g>'
         f'<rect x="180" y="424" width="390" height="2" fill="url(#rule)"/>'
         f'<rect x="630" y="424" width="390" height="2" fill="url(#ruleR)"/>{diamond(600, 425, 10)}'
         + text(cx, 472, "Full Stack Engineer · AI Workflows", 34, PALE, 600, 2)
         + text(cx, 512, "React · TypeScript · Node.js · Python", 25, GOLD, 500, 3))
-    svg("hero", w, h, "Aurélio Venturelli, Full Stack Engineer", body, defs)
+    svg("hero", w, h, "Aurélio Delmondes, Full Stack Engineer", body, defs)
 
 
 def section(slug, label):
