@@ -1,223 +1,190 @@
 <div align="center">
 
-<!-- HERO -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0d1117,25:B8860B,50:D4AF37,75:B8860B,100:0d1117&height=160&section=header&text=Aur%C3%A9lio%20Venturelli&fontSize=54&fontColor=FFFFFF&fontAlignY=34&desc=Full%20Stack%20Engineer%20%C2%B7%20Product-Focused%20%C2%B7%20AI%20Workflows&descSize=18&descAlignY=58&descColor=F5D78E&animation=fadeIn" />
+<img width="100%" src="assets/hero.svg" alt="Aurélio Venturelli, Full Stack Engineer and AI Workflows. React, TypeScript, Node.js, Python" />
 
-<!-- TYPING -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=2800&color=FFD700&center=true&vCenter=true&width=760&lines=Software+Engineer+%40+Engineering+Brasil;4%2B+years+shipping+idea+%E2%86%92+production;Data+%7C+AI+Agents+%7C+Remote+GMT-3" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- STATUS -->
-<img src="https://img.shields.io/badge/Open_to-Remote_Full_Stack_%26_Product_Roles-FFD700?style=for-the-badge&labelColor=0d1117" />
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=venturelli-91&style=for-the-badge&color=D4AF37&label=Profile_Views&labelColor=0d1117" />
+**Open to remote full stack and product roles · Available across time zones**
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=About&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
+<h3 align="center"><img width="100%" src="assets/section-about.svg" alt="About" /></h3>
 
 <table>
 <tr>
-<td width="150" align="center" valign="top">
+<td width="140" align="center">
 
-<img src="https://github.com/venturelli-91.png" width="100" />
+<img src="https://github.com/venturelli-91.png" width="110" alt="Portrait of Aurélio Venturelli" />
 
-<br/>
-
-📍 Brasília, Brazil<br/>
-🕒 GMT-3 · 100% async<br/>
-🗣️ English & Portuguese
+**Brasília, Brazil**<br/>
+UTC-3 · Remote<br/>
+English · Portuguese
 
 </td>
-<td valign="top">
+<td>
 
-Full Stack Engineer with **4+ years shipping from idea to production** — **React, TypeScript, Node.js and Python** — after a **14-year career as a Chemistry teacher**. That background is the source of everything: I own problems nobody assigned and write code for the next person who reads it.
+Full Stack Engineer with **4+ years shipping products from idea to production** with React, TypeScript, Node.js and Python, after **14 years as a Chemistry teacher**.
 
-<br/>
+Now at **Engineering Brasil**, where I cut a telecom's delay in detecting network incidents from **up to 7 days to under 24 hours** with a daily Python and BigQuery pipeline: **~4M rows a day, 0 malformed rows**.
 
-Currently a **Software Engineer at Engineering Brasil**, where I cut a telecom's network-incident detection from **up to 7 days → under 24 hours** with a daily **Python + BigQuery** pipeline moving **~4M rows/day with 0 malformed rows**.
+I have put **three AI workflows into production**, working directly with client teams: an HR usage report, a CRM lead pipeline and a RAG support assistant for 13,000+ students.
 
 </td>
 </tr>
 </table>
 
-<br/>
+<h3 align="center"><img width="100%" src="assets/section-triumphs.svg" alt="Triumphs" /></h3>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=Impact&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
+<img width="100%" src="assets/triumphs.svg" alt="Network-incident detection cut from 7 days to under 24 hours at Engineering Brasil. About 4M rows a day with 0 malformed rows at Engineering Brasil. RAG assistant for 13,000+ students at Mibbers. Mobile blocking time from 10,270 ms to 0 ms at Refatorando. 16 days to production with 503 tests at Slyng. 50+ developers mentored, 10+ got job offers, at Refatorando." />
 
-<table align="center">
-<tr align="center">
-<td><img src="https://img.shields.io/badge/Experience-4%2B_years-FFD700?style=for-the-badge&labelColor=0d1117" /></td>
-<td><img src="https://img.shields.io/badge/Active_Users-13%2C000%2B-FFD700?style=for-the-badge&labelColor=0d1117" /></td>
-<td><img src="https://img.shields.io/badge/Data_Throughput-4M_rows%2Fday-FFD700?style=for-the-badge&labelColor=0d1117" /></td>
-</tr>
-<tr align="center">
-<td><img src="https://img.shields.io/badge/PIN_Auth_Success-97%25-FFD700?style=for-the-badge&labelColor=0d1117" /></td>
-<td><img src="https://img.shields.io/badge/Students_Reached-150%2C000%2B-FFD700?style=for-the-badge&labelColor=0d1117" /></td>
-<td><img src="https://img.shields.io/badge/Company_Revenue-R%2430M-FFD700?style=for-the-badge&labelColor=0d1117" /></td>
-</tr>
-</table>
+<h3 align="center"><img width="100%" src="assets/section-career.svg" alt="Career" /></h3>
+
+<details open>
+<summary><b>Engineering Brasil</b> · Software Engineer · <i>Oct 2026 – Present</i></summary>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=Experience&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
+> Data pipelines for a major Brazilian telecom
 
-- **Engineering Brasil** · Software Engineer · *2026–present* — cut network-incident detection from **7 days → under 24h** (4M rows/day)
-- **Slyng** · Software Engineer · *Sep–Oct 2026* — training-usage report shipped to production in **16 days**, 503 tests
-- **Mibbers** · Full Stack Engineer · *2025–2026* — passwordless PIN login at **97%** success; RAG assistant for 13k students
-- **Refatorando** · Product Engineer · *2025–2026* — 150k users · R$30M revenue; mentored **50+ devs (10 hired)**
-- **Freelance · JOBmodel** · Full Stack Engineer · *2022–2026* — 3-role platform frontend, all data behind **29 custom hooks**
+- Moved the network inventory from a weekly file to a daily pipeline, with no change to the portal.
+- Built a validation chain that stops a bad file from replacing the last good one: ~4M rows in under 5 minutes, 146 tests.
+- Chose tools by measurement: plain Python ran the conversion **10x faster than Vaex**, and a 3.9M-customer reconciliation ran **4x faster than PySpark**.
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=Skills&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
-
-<table align="center">
-<tr>
-<td align="center" width="130"><img src="https://img.shields.io/badge/Expert-FFD700?style=for-the-badge&labelColor=0d1117" /></td>
-<td valign="middle">React · Next.js · TypeScript · Node.js · NestJS</td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/Advanced-D4AF37?style=for-the-badge&labelColor=0d1117" /></td>
-<td valign="middle">Python · PostgreSQL · BigQuery · AI Agents · RAG · LangGraph · Testing (pytest · Vitest · k6)</td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/Proficient-B8860B?style=for-the-badge&labelColor=0d1117" /></td>
-<td valign="middle">Go · Java · Docker · CI/CD</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,go,java,react,nextjs,nodejs" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nestjs,express,postgres,supabase,redis,docker,gcp,git" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Claude_Code-D4AF37?style=for-the-badge&logo=anthropic&logoColor=0d1117&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/LangGraph-D4AF37?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/MCP-D4AF37?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/n8n-D4AF37?style=for-the-badge&logo=n8n&logoColor=0d1117&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/BigQuery-D4AF37?style=for-the-badge&logo=googlebigquery&logoColor=0d1117&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/k6-D4AF37?style=for-the-badge&logo=k6&logoColor=0d1117&labelColor=0d1117" />
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=Open%20Source&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
-
-<div align="center">
-
-### 🤖 Agent Orchestrator
-
-<a href="https://github.com/venturelli-91/agent-softhouse-orchestrator">
-  <img src="https://img.shields.io/badge/TypeScript_·_LangGraph.js-D4AF37?style=for-the-badge&labelColor=0d1117" />
-</a>
-
-> A multi-agent orchestrator that turns a plain-English request into a draft PR through triage, planning, dev, review and QA agents — nothing merges until a person approves the exact commit. Rules in code, not prompts: token budget, 3-revision cap, **81 unit tests**.
-
-### ⚡ Comporta
-
-<a href="https://github.com/venturelli-91/comporta_proxy">
-  <img src="https://img.shields.io/badge/Go_·_k6-D4AF37?style=for-the-badge&labelColor=0d1117" />
-</a>
-
-> An LLM gateway with a key per app, rate limits, monthly budgets and masking of Brazilian personal data (0.97 precision, 0.91 recall). Load-tested with k6: **~1,000 req/s, ~1.7 ms p95 overhead**.
-
-</div>
-
-<br/>
-
-<details>
-<summary>🗂️ More projects</summary>
-
-<br/>
-
-<div align="center">
-
-| Project | Description | Stack |
-| ------- | ----------- | ----- |
-| 🧪 [**API Mock Studio**](https://github.com/venturelli-91/APImock_studio) | Postman-inspired API testing with real HTTP requests & persisted history | Next.js · TypeScript · Tailwind |
-| 🏨 [**Hotel Reservation**](https://github.com/venturelli-91/hotel_reservation) | E-commerce platform for hotel reservations with integrated database | React · Node.js · PostgreSQL |
-| 📅 [**Meet Schedule**](https://github.com/venturelli-91/meet_schedule) | Calendly API scheduling with tested production flows & SSR/SSG | Next.js · TypeScript · Tailwind |
-| 📝 [**Posts CRUD**](https://github.com/venturelli-91/posts_crud) | Full CRUD with optimistic updates & client-side caching | React Query · Zustand · Radix |
-| 📅 [**Timeline Board**](https://github.com/venturelli-91/timeline_board) | Task management with timeline & drag-and-drop | Next.js · TypeScript · Zustand |
-| 📊 [**Sales Dashboard**](https://github.com/venturelli-91/sales_dashboard) | Sales dashboard with full backend integration | React · Node.js · PostgreSQL |
-
-</div>
-
-<br/>
+`Python` `BigQuery` `Google Cloud` `Oracle` `Control-M` `Airflow` `PySpark`
 
 </details>
 
+<details>
+<summary><b>Slyng</b> · Software Engineer · <i>Sep 2026 – Oct 2026</i></summary>
+
+<br/>
+
+> AI-adoption startup that has trained 250+ professionals at Tok & Stok, Mobly and CPFL
+
+- Shipped a training-usage report to production in **16 days**, live at the first 2 client companies.
+- Made the report fail closed: one wrong number or the wrong company stops the output. **503 tests**.
+- Cut the payload by **64%** to lower the LLM token cost of each report.
+
+`TypeScript` `Next.js` `Supabase` `Clerk` `Claude Code` `MCP` `Vitest`
+
+</details>
+
+<details>
+<summary><b>Mibbers</b> · Full Stack Engineer · <i>Oct 2025 – Sep 2026</i></summary>
+
+<br/>
+
+> Digital learning platform with 13,000+ active students
+
+- Designed the community product end to end, adopted by the first producer and its 500 active customers.
+- Made a passwordless PIN the main sign-in across 3 products: **97% of the first 100 members-area users** verified successfully.
+- Built a RAG support assistant with pgvector and DeepSeek, chosen through evals on cost, latency and accuracy.
+
+`Next.js` `TypeScript` `NestJS` `OpenAPI` `n8n` `pgvector` `DeepSeek API`
+
+</details>
+
+<details>
+<summary><b>Refatorando</b> · Product Engineer · <i>Aug 2025 – Sep 2026</i></summary>
+
+<br/>
+
+> Tech-education company with 150,000+ active users and R$30M+ in revenue
+
+- Automated a manual sales task for 200+ leads: an LLM judge writes to the CRM only at ≥0.8 confidence.
+- Created the MVB Incubator, where ~70 junior developers work on a real product.
+- Rebuilt the AI program's landing page: mobile blocking time from **10,270 ms to 0 ms**, PageSpeed **98 mobile and 100 desktop**.
+- Mentored **50+ developers**; 10+ got job offers.
+
+`Next.js` `Express.js` `n8n` `DeepSeek API` `Python` `Node.js`
+
+</details>
+
+<details>
+<summary><b>Freelance · JOBmodel</b> · Full Stack Engineer · <i>Oct 2022 – Apr 2026</i></summary>
+
+<br/>
+
+> São Paulo startup building a creator and advertiser platform
+
+- Built the frontend of a 3-role platform as one of 3 developers, with 7 route groups and 15 domain services.
+- Put all data access behind **29 custom hooks** and closed an SSR exposure on admin routes.
+- Replaced Google Maps with IBGE and OpenStreetMap data, removing per-request billing.
+
+`Next.js 14` `TypeScript` `Socket.io`
+
+</details>
+
+<h3 align="center"><img width="100%" src="assets/section-arsenal.svg" alt="Arsenal" /></h3>
+
 <div align="center">
-  <a href="https://aurelioventurelli.vercel.app">
-    <img src="https://img.shields.io/badge/See_full_portfolio-FFD700?style=for-the-badge&labelColor=0d1117" />
-  </a>
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,nestjs,express,python,go,java,postgres,supabase,prisma,gcp,azure,docker,cloudflare,vercel,githubactions,git&perline=10" alt="TypeScript, React, Next.js, Tailwind, Node.js, NestJS, Express, Python, Go, Java, PostgreSQL, Supabase, Prisma, Google Cloud, Azure, Docker, Cloudflare, Vercel, GitHub Actions, Git" />
+
+<br/>
+
+| Field | Tools |
+| :-- | :-- |
+| **Frontend** | React · Next.js · TypeScript · TanStack Query · Zustand · Zod · Tailwind CSS · Radix UI · Socket.io · ARIA |
+| **Backend & APIs** | Node.js · NestJS · Express.js · Python · Go · Java · REST · OpenAPI · Prisma · PostgreSQL · Supabase |
+| **Data & Cloud** | BigQuery · PySpark · Oracle · Control-M · Airflow · Google Cloud · Azure · Docker · Cloudflare R2 |
+| **AI** | Claude Code · MCP · LangGraph · RAG · pgvector · AI agents · LLM-as-judge · evals · n8n · LLM gateways |
+| **Quality & Delivery** | pytest · Vitest · Go testing · k6 · code review · GitHub Actions · CI/CD · Biome |
+
+</div>
+
+<h3 align="center"><img width="100%" src="assets/section-masterworks.svg" alt="Masterworks" /></h3>
+
+<a href="https://github.com/venturelli-91/agent-softhouse-orchestrator"><img width="100%" src="assets/project-orchestrator.svg" alt="Agent Orchestrator: from a plain-English request to a draft PR. TypeScript and LangGraph.js" /></a>
+
+Triage, planning, dev, review and QA agents turn a request into a draft PR, and a person approves the exact commit before anything merges. The rules live in code, not prompts: token budget, 3-revision cap and **81 unit tests**.
+
+<a href="https://github.com/venturelli-91/comporta_proxy"><img width="100%" src="assets/project-comporta.svg" alt="Comporta: LLM gateway with keys, budgets and data masking. Go and k6" /></a>
+
+A key per app, rate limits, monthly budgets and masking of Brazilian personal data (**0.97 precision, 0.91 recall**). Load-tested with k6 against a simulated provider: **~1,000 req/s with ~1.7 ms p95 overhead**.
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br/>
+
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| [**API Mock Studio**](https://github.com/venturelli-91/APImock_studio) | Postman-inspired API testing with real HTTP requests and persisted history | Next.js · TypeScript · Tailwind |
+| [**Hotel Reservation**](https://github.com/venturelli-91/smart_hospitality_booking_platform) | E-commerce platform for hotel reservations with integrated database | React · Node.js · PostgreSQL |
+| [**Posts CRUD**](https://github.com/venturelli-91/posts_crud) | Full CRUD with optimistic updates and client-side caching | React Query · Zustand · Radix |
+| [**Timeline Board**](https://github.com/venturelli-91/timeline_board) | Task management with timeline and drag-and-drop | Next.js · TypeScript · Zustand |
+| [**Sales Dashboard**](https://github.com/venturelli-91/smart_sales_dashboard) | Sales dashboard with full backend integration | React · Node.js · PostgreSQL |
+
+</details>
+
+<h3 align="center"><img width="100%" src="assets/section-honours.svg" alt="Honours" /></h3>
+
+<div align="center">
+
+| Honour | Institution | Date |
+| :-- | :-- | :-- |
+| **Claude Code in Action** (certification) | Anthropic | Mar&nbsp;2026 |
+| **Spec-driven development and context engineering** (workshop) | Tech Leads Club | May&nbsp;2026 |
+| **Systems Analysis and Development** (technologist degree) | Estácio de Sá | 2021&#8288;–&#8288;2024 |
+| **Chemistry Education** (bachelor's degree) | University of Brasília (UnB) | 2009&#8288;–&#8288;2014 |
+| **Volunteer president**, free university-prep program for low-income students | Vestibular Cidadão | 2012&#8288;–&#8288;2017 |
+
+</div>
+
+<h3 align="center"><img width="100%" src="assets/section-chronicle.svg" alt="Chronicle" /></h3>
+
+<img width="100%" src="assets/skyline.svg" alt="Golden 3D skyline of my GitHub contributions in the last year, with total, longest streak and best day" />
+
+<h3 align="center"><img width="100%" src="assets/section-connect.svg" alt="Let's Connect" /></h3>
+
+<div align="center">
+
+<a href="mailto:venturelli.dev@gmail.com"><img width="190" src="assets/button-email.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/aurelioventurelli/"><img width="190" src="assets/button-linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://wa.me/5561993608080"><img width="190" src="assets/button-whatsapp.svg" alt="WhatsApp" /></a>
+<a href="https://aurelioventurelli.vercel.app"><img width="190" src="assets/button-portfolio.svg" alt="Portfolio" /></a>
+
 </div>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=Certifications%20%26%20Education&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Claude_Code_in_Action-Anthropic_·_Mar_2026-D4AF37?style=for-the-badge&logo=anthropic&logoColor=0d1117&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Spec--Driven_Dev-Tech_Leads_Club_·_May_2026-D4AF37?style=for-the-badge&labelColor=0d1117" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Systems_Analysis_%26_Dev-Estácio_de_Sá_·_2021–2024-D4AF37?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/Chemistry_Education-UnB_·_2009–2014-D4AF37?style=for-the-badge&labelColor=0d1117" />
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=GitHub%20Activity&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=venturelli-91&show_icons=true&theme=transparent&title_color=FFD700&text_color=F5D78E&icon_color=D4AF37&bg_color=0d1117&hide_border=true&ring_color=FFD700&rank_icon=github" />
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venturelli-91&layout=compact&theme=transparent&title_color=FFD700&text_color=F5D78E&bg_color=0d1117&hide_border=true&langs_count=8" />
-
-<br/><br/>
-
-
-<br/><br/>
-
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&section=header&text=Let%27s%20Connect&fontSize=20&fontColor=FFD700&fontAlignY=50&color=0d1117&animation=fadeIn" />
-
-<div align="center">
-
-<a href="mailto:venturelli.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/aurelioventurelli/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://wa.me/5561993608080">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-<a href="https://github.com/venturelli-91">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://aurelioventurelli.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-FFD700?style=for-the-badge&labelColor=0d1117" />
-</a>
-
-</div>
-
-<br/>
-
-<!-- FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:D4AF37,100:0d1117&height=120&section=footer&text=Product-Focused+%7C+Open+to+Remote+%7C+Let%27s+build+something+real.&fontSize=16&fontColor=FFD700&fontAlignY=65&animation=fadeIn" />
+<img width="100%" src="assets/footer.svg" alt="Let's build something real. Brazil, UTC-3, Remote" />
