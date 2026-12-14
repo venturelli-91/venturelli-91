@@ -179,10 +179,10 @@ A key per app, rate limits, monthly budgets and masking of Brazilian personal da
 
 <div align="center">
 
-<a href="mailto:venturelli.dev@gmail.com"><img width="190" src="assets/button-email.svg" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/aurelioventurelli/"><img width="190" src="assets/button-linkedin.svg" alt="LinkedIn" /></a>
-<a href="https://wa.me/5561993608080"><img width="190" src="assets/button-whatsapp.svg" alt="WhatsApp" /></a>
-<a href="https://aurelioventurelli.vercel.app"><img width="190" src="assets/button-portfolio.svg" alt="Portfolio" /></a>
+<a href="mailto:venturelli.dev@gmail.com"><img width="155" src="assets/button-email.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/aurelioventurelli/"><img width="155" src="assets/button-linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://wa.me/5561993608080"><img width="155" src="assets/button-whatsapp.svg" alt="WhatsApp" /></a>
+<a href="https://aurelioventurelli.vercel.app"><img width="155" src="assets/button-portfolio.svg" alt="Portfolio" /></a>
 
 </div>
 
