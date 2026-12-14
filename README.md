@@ -187,11 +187,9 @@ Currently a **Software Engineer at Engineering Brasil**, where I cut a telecom's
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=venturelli-91&theme=tokyo-night&bg_color=0d1117&color=D4AF37&line=FFD700&point=FFC107&area=true&area_color=B8860B&hide_border=true" />
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/venturelli-91/venturelli-91/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
